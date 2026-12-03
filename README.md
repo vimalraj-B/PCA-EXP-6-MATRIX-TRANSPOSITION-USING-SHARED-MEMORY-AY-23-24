@@ -1,20 +1,14 @@
-# PCA-EXP-6-MATRIX-TRANSPOSITION-USING-SHARED-MEMORY-AY-23-24
-<h3>AIM:</h3>
-<h3>ENTER YOUR NAME</h3>
-<h3>ENTER YOUR REGISTER NO</h3>
-<h3>EX. NO</h3>
-<h3>DATE</h3>
-<h1> <align=center> MATRIX TRANSPOSITION USING SHARED MEMORY </h3>
-  Implement Matrix transposition using GPU Shared memory.</h3>
-
-## AIM:
+# PCA-EXP-6-MATRIX-TRANSPOSITION-USING-SHARED-MEMORY-AY-23-2
+### Developed By : VIMALRAJ B
+### Register Number : 212224230304
+### AIM:
 To perform Matrix Multiplication using Transposition using shared memory.
 
 ## EQUIPMENTS REQUIRED:
 Hardware – PCs with NVIDIA GPU & CUDA NVCC
 Google Colab with NVCC Compiler
 
-## PROCEDURE:
+### PROCEDURE:
  CUDA_SharedMemory_AccessPatterns:
 
 1. Begin Device Setup
@@ -60,7 +54,7 @@ Google Colab with NVCC Compiler
 
 16. End of Algorithm
 
-## PROGRAM:
+### PROGRAM:
 ```c
 %%writefile mattran.cu
 #include <stdio.h>
@@ -262,8 +256,8 @@ int main(int argc, char **argv)
 }
 
 ```
-## OUTPUT:
+### OUTPUT:
 <img width="1817" height="675" alt="image" src="https://github.com/user-attachments/assets/678b61a4-f68e-4a14-9df7-faa8b9c97b5b" />
 
-## RESULT:
+### RESULT:
 Thus the program has been executed by using CUDA to transpose a matrix. It is observed that there are variations shared memory and global memory implementation. The elapsed times are recorded as _______________.
